@@ -1,0 +1,83 @@
+.container {
+    display: grid;
+    grid-template-areas:
+        "header"
+        "main"
+        "footer";
+    grid-template-rows: auto 1fr auto;
+    gap: 20px;
+}
+
+header {
+    grid-area: header;
+    text-align: center;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px;
+    margin: 20px;
+    background-color: whitesmoke;
+
+}
+
+footer {
+    grid-area: footer;
+    text-align: center;
+}
+
+
+.menu-column {
+    text-align: center;
+    width: 80%;
+    padding: 5px;
+    margin: 10px;
+}
+
+.food-item,
+.color-drinks,
+.hot-drink {
+    margin-bottom: 30px;
+    /*display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    padding: 15px;
+    width: 220px;*/
+}
+
+h1 {
+    font-size: 50px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+h2 {
+    font-family: sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+    font-family: sans-serif;
+    font-weight: normal;
+
+}
+
+p {
+    font-family: sans-serif;
+}
+
+html {
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    padding: 20px;
+    background-color: blanchedalmond;
+}
